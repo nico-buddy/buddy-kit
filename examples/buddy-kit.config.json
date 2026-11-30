@@ -11,8 +11,7 @@
   },
   "playbook": {
     "skill": "sls-query-playbook",
-    "base": "skills/sls-query-playbook/base",
-    "overlayTemplate": "skills/sls-query-playbook/overlay.template.md"
+    "base": "skills/sls-query-playbook/base"
   },
   "targets": ["workbuddy", "claude-code", "cursor", "agent-plugin"]
 }

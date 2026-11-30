@@ -31,11 +31,23 @@ buddy-kit 的做法不是合并文本，而是**按目录划清所有权**：`SK
 
 Node.js >= 20.12。
 
+**从 GitHub 安装（推荐）**——`prepare` 脚本会在安装时自动编译，无需手动 build：
+
 ```bash
-cd D:/workspace/tools/buddyKit
+npm install -g github:nico-buddy/buddy-kit
+buddy-kit --version
+```
+
+**本地开发**——clone 后安装会同样触发 `prepare`：
+
+```bash
+git clone git@github.com:nico-buddy/buddy-kit.git
+cd buddy-kit
 npm install
-npm run build
 npm link          # 之后可直接用 buddy-kit
+
+# 改代码后重新编译
+npm run build
 ```
 
 ## 快速上手

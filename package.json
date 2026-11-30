@@ -1,19 +1,19 @@
 {
   "name": "buddy-kit",
   "version": "0.1.0",
-  "description": "Package manager and overlay builder for buddy CLIs and playbooks",
+  "description": "Package manager for buddy CLIs and playbooks (scenarios-based customization)",
   "bin": {
     "buddy-kit": "dist/main.js"
   },
   "main": "dist/main.js",
   "files": [
     "dist",
-    "templates",
     "examples",
     "README.zh-CN.md"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
     "start": "node dist/main.js",
     "test": "jest --runInBand",
     "typecheck": "tsc --noEmit -p tsconfig.json"
