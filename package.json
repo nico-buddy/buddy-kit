@@ -1,0 +1,41 @@
+{
+  "name": "buddy-kit",
+  "version": "0.1.0",
+  "description": "Package manager and overlay builder for buddy CLIs and playbooks",
+  "bin": {
+    "buddy-kit": "dist/main.js"
+  },
+  "main": "dist/main.js",
+  "files": [
+    "dist",
+    "templates",
+    "examples",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "test": "jest --runInBand",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "keywords": [
+    "cli",
+    "plugin",
+    "skill",
+    "overlay",
+    "playbook",
+    "marketplace"
+  ],
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.0.0",
+    "jest": "^30.0.0",
+    "ts-jest": "^29.4.0",
+    "typescript": "^5.7.0"
+  }
+}

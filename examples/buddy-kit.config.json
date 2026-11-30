@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "sls-query",
+  "version_string": "0.2.0",
+  "description": "阿里云 SLS 日志查询 CLI + playbook",
+  "cli": {
+    "bin": "slsb",
+    "path": ".",
+    "buildCommand": "npm run build",
+    "installCommand": "npm link"
+  },
+  "playbook": {
+    "skill": "sls-query-playbook",
+    "base": "skills/sls-query-playbook/base",
+    "overlayTemplate": "skills/sls-query-playbook/overlay.template.md"
+  },
+  "targets": ["workbuddy", "claude-code", "cursor", "agent-plugin"]
+}
